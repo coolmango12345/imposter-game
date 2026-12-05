@@ -1,0 +1,379 @@
+# IMPOSTER GAME WORD LIST
+#
+# How to edit:
+# - A name in [square brackets] starts a category. That name is the hint imposters see.
+# - Under it, put one word per line:   Secret word | Decoy word
+# - The decoy is the similar word imposters get in Undercover mode.
+#   If you leave out "| Decoy word", the game uses another word from the same category.
+# - Lines starting with # are notes and are ignored. Blank lines are fine.
+# - To add a category, add a new [Name] line with words under it. To remove one, delete its block.
+# - Aim for at least 6 words per category so the imposter's 6-choice guess grid works well.
+# The main copy of this list is the "Imposter Game Word List" Claude Doc. Ask Claude to sync it here.
+# You can also edit this file directly on GitHub and commit; the live game rebuilds itself in about a minute.
+# If it does not update, open the Actions tab on GitHub to see what went wrong.
+
+[Places & Locations]
+Beach | Lake
+Airport | Train Station
+Hospital | Clinic
+Library | Bookstore
+Casino | Arcade
+Submarine | Battleship
+Space Station | Observatory
+Movie Theater | Concert Hall
+Zoo | Aquarium
+Gym | Yoga Studio
+Museum | Art Gallery
+School | University
+Bank | Post Office
+Restaurant | Cafe
+Supermarket | Farmers Market
+Hotel | Hostel
+Cruise Ship | Ferry
+Amusement Park | Water Park
+Prison | Police Station
+Church | Temple
+Stadium | Arena
+Farm | Ranch
+Desert | Savanna
+Jungle | Swamp
+Ski Resort | Ice Rink
+Nightclub | Karaoke Bar
+Campsite | Cabin
+Castle | Palace
+Lighthouse | Harbor
+Volcano | Mountain
+Railway Platform | Bus Stand
+Dhaba | Food Court
+Varanasi Ghat | River Bank
+Wedding Hall | Banquet Hall
+Hill Station | Beach Resort
+Sabzi Mandi | Fish Market
+Cricket Ground | Football Ground
+Golden Temple | Gurudwara
+Kirana Store | Medical Shop
+
+[Food & Drinks]
+Coffee | Tea
+Pizza | Calzone
+Sushi | Ramen
+Burger | Hot Dog
+Pancakes | Waffles
+Ice Cream | Frozen Yogurt
+Chocolate | Caramel
+Tacos | Burritos
+Spaghetti | Lasagna
+Popcorn | Nachos
+Croissant | Bagel
+Orange Juice | Lemonade
+Milkshake | Smoothie
+Steak | Pork Chop
+Fried Chicken | Chicken Nuggets
+Donut | Muffin
+Cheesecake | Brownie
+Salad | Coleslaw
+Soup | Stew
+Watermelon | Pineapple
+Strawberry | Cherry
+Banana | Mango
+Peanut Butter | Nutella
+Cereal | Oatmeal
+Honey | Maple Syrup
+Hot Sauce | Ketchup
+Cupcake | Cookie
+Wine | Champagne
+Cheese | Butter
+Avocado | Cucumber
+Pav Bhaji | Vada Pav
+Chole Bhature | Puri Sabzi
+Rajma Chawal | Dal Chawal
+Kulfi | Falooda
+Rasmalai | Kheer
+Kaju Katli | Barfi
+Gajar Halwa | Sooji Halwa
+Mysore Pak | Besan Laddu
+Upma | Poha
+Pesarattu | Uttapam
+Chicken 65 | Chilli Chicken
+Pulihora | Lemon Rice
+Mango Pickle | Gongura Pickle
+Sugarcane Juice | Coconut Water
+Paneer Tikka | Chicken Tikka
+Maggi | Cup Noodles
+
+[Everyday Objects]
+Umbrella | Raincoat
+Toothbrush | Hairbrush
+Scissors | Knife
+Pillow | Blanket
+Mirror | Window
+Candle | Flashlight
+Backpack | Suitcase
+Wallet | Purse
+Keys | Padlock
+Remote Control | Game Controller
+Headphones | Speaker
+Laptop | Tablet
+Smartphone | Smartwatch
+Clock | Calendar
+Lamp | Chandelier
+Chair | Sofa
+Bed | Hammock
+Refrigerator | Freezer
+Microwave | Oven
+Washing Machine | Dishwasher
+Stapler | Paper Clip
+Pencil | Crayon
+Notebook | Sticky Notes
+Sunglasses | Glasses
+Shoes | Socks
+Hat | Helmet
+Towel | Bathrobe
+Camera | Binoculars
+Bicycle | Scooter
+Balloon | Kite
+Steel Tumbler | Glass
+Bindi | Earrings
+Ceiling Fan | Table Fan
+Chappals | Sandals
+Broom | Mop
+Matka | Water Bottle
+Diya | Lantern
+Mosquito Bat | Fly Swatter
+Rolling Pin | Tawa
+Bucket and Mug | Shower
+Dupatta | Scarf
+Agarbatti | Perfume
+
+[Movies & Pop Culture]
+Superhero | Supervillain
+Zombie | Vampire
+Wizard | Witch
+Pirate | Ninja
+Robot | Alien
+Dragon | Unicorn
+Red Carpet | Award Show
+Selfie | Livestream
+Podcast | Radio Show
+Reality TV | Game Show
+Video Game | Board Game
+Boy Band | Rock Band
+Music Video | Movie Trailer
+Sitcom | Soap Opera
+Cartoon | Anime
+Comic Book | Graphic Novel
+Meme | GIF
+Influencer | Celebrity
+Time Travel | Teleportation
+Haunted House | Escape Room
+Spy | Secret Agent
+Cowboy | Sheriff
+Mermaid | Fairy
+Sequel | Remake
+Plot Twist | Cliffhanger
+Theme Song | Soundtrack
+Star Wars | Star Trek
+Harry Potter | Lord of the Rings
+Titanic | Avatar
+Batman | Spider-Man
+Jurassic Park | King Kong
+Frozen | Moana
+Bigg Boss | Kaun Banega Crorepati
+Mahabharat | Ramayan
+Chhota Bheem | Motu Patlu
+Shaktimaan | Krrish
+3 Idiots | PK
+Dhoom | Race
+Indian Idol | Dance India Dance
+Antakshari | Dumb Charades
+Instagram Reels | YouTube Shorts
+
+[Animals]
+Lion | Tiger
+Dog | Wolf
+Cat | Rabbit
+Elephant | Rhino
+Giraffe | Zebra
+Penguin | Seal
+Dolphin | Shark
+Whale | Octopus
+Eagle | Owl
+Parrot | Flamingo
+Snake | Lizard
+Crocodile | Turtle
+Monkey | Gorilla
+Kangaroo | Koala
+Bear | Panda
+Horse | Donkey
+Cow | Goat
+Pig | Sheep
+Chicken | Duck
+Frog | Snail
+Bee | Butterfly
+Spider | Scorpion
+Camel | Llama
+Squirrel | Hamster
+Bat | Raccoon
+Jellyfish | Starfish
+Peacock | Swan
+Cheetah | Leopard
+Hedgehog | Porcupine
+Sloth | Anteater
+Cobra | Python
+Buffalo | Ox
+Mongoose | Ferret
+Crow | Pigeon
+Mosquito | Housefly
+
+[Jobs & Professions]
+Doctor | Nurse
+Teacher | Professor
+Firefighter | Paramedic
+Police Officer | Security Guard
+Chef | Baker
+Pilot | Flight Attendant
+Astronaut | Scientist
+Lawyer | Judge
+Dentist | Surgeon
+Farmer | Gardener
+Plumber | Electrician
+Mechanic | Engineer
+Photographer | Painter
+Actor | Comedian
+Singer | DJ
+Journalist | Author
+Architect | Carpenter
+Barber | Hairdresser
+Waiter | Bartender
+Taxi Driver | Bus Driver
+Mail Carrier | Delivery Driver
+Programmer | Web Designer
+Veterinarian | Zookeeper
+Librarian | Bookseller
+Lifeguard | Swim Coach
+Magician | Clown
+Accountant | Banker
+Soldier | Sailor
+Tour Guide | Travel Agent
+Coach | Referee
+Auto Driver | Cab Driver
+Chaiwala | Street Vendor
+Pandit | Priest
+Dhobi | Dry Cleaner
+Watchman | Gatekeeper
+IAS Officer | Politician
+Software Engineer | Data Analyst
+Cricketer | Umpire
+Tailor | Cobbler
+
+[Desi Favourites]
+Biryani | Butter Chicken
+Samosa | Pakora
+Chai | Badam Milk
+Diwali | Holi
+Cricket | Kabaddi
+Auto Rickshaw | Cycle Rickshaw
+Taj Mahal | Red Fort
+Bollywood | Tollywood
+Dosa | Idli
+Gulab Jamun | Rasgulla
+Butter Chicken | Paneer Butter Masala
+Pani Puri | Bhel Puri
+Jalebi | Laddu
+Saree | Lehenga
+Kurta | Sherwani
+Rangoli | Mehendi
+Lassi | Buttermilk
+Ganesh Chaturthi | Navratri
+Thali | Tiffin
+Roti | Naan
+IPL | World Cup
+Virat Kohli | Rohit Sharma
+MS Dhoni | Sachin Tendulkar
+Shah Rukh Khan | Salman Khan
+Rajinikanth | Amitabh Bachchan
+Pressure Cooker | Kadai
+Carrom | Ludo
+Train Journey | Road Trip
+Goa | Kerala
+Mumbai | Delhi
+Indian Wedding | Engagement
+
+[Hyderabad & Telangana]
+Charminar | Taj Mahal
+Golconda Fort | Qutb Shahi Tombs
+Hussain Sagar | Durgam Cheruvu
+Ramoji Film City | Wonderla
+Birla Mandir | Chilkur Balaji
+Hitech City | Gachibowli
+Metro Rail | Rapido
+Necklace Road | Tank Bund
+Haleem | Kebab
+Irani Chai | Filter Coffee
+Osmania Biscuit | Karachi Biscuit
+Double ka Meetha | Qubani ka Meetha
+Mirchi Bajji | Punugulu
+Paradise | Bawarchi
+Ugadi | Sankranti
+Pearls | Bangles
+Nizam | Sultan
+Sunrisers Hyderabad | Cricket
+Allu Arjun | Mahesh Babu
+Prabhas | Jr NTR
+Chiranjeevi | Nagarjuna
+Numaish | Charminar
+Tollywood | TV Serial
+IKEA | Inorbit Mall
+Shamshabad Airport | ORR
+
+[Telugu Movies]
+Magadheera | Sye Raa
+Arya 2 | Julayi
+Kick | Krack
+Arundhati | Bhaagamathie
+Baahubali | Bimbisara
+RRR | Magadheera
+Pushpa | Rangasthalam
+Salaar | Saaho
+Eega | Karthikeya 2
+Arjun Reddy | Geetha Govindam
+Geetha Govindam | Dear Comrade
+Rangasthalam | Uppena
+Ala Vaikunthapurramuloo | Attarintiki Daredi
+Sarileru Neekevvaru | Maharshi
+Srimanthudu | Bharat Ane Nenu
+Dookudu | Aagadu
+Businessman | Spyder
+Gabbar Singh | Bheemla Nayak
+Attarintiki Daredi | Ala Vaikunthapurramuloo
+Jersey | Hi Nanna
+Mahanati | Sita Ramam
+Fidaa | Love Story
+Pelli Choopulu | Ee Nagaraniki Emaindi
+Ee Nagaraniki Emaindi | Jathi Ratnalu
+Jathi Ratnalu | DJ Tillu
+Uppena | Baby
+Sita Ramam | Hi Nanna
+Karthikeya 2 | HanuMan
+HanuMan | Karthikeya 2
+Kalki 2898 AD | Saaho
+Devara | Aravinda Sametha
+Akhanda | Veera Simha Reddy
+Bheemla Nayak | Vakeel Saab
+Temper | Jai Lava Kusa
+Janatha Garage | Nannaku Prematho
+Race Gurram | Sarrainodu
+Maharshi | Srimanthudu
+Bharat Ane Nenu | Leader
+Ye Maaya Chesave | Ninnu Kori
+Manam | Soggade Chinni Nayana
+Kshanam | Goodachari
+Baby | Uppena
+Dasara | Rangasthalam
+Hi Nanna | Jersey
+Mirchi | Srimanthudu
+DJ Tillu | Tillu Square
+Waltair Veerayya | Khaidi No. 150
+Guntur Kaaram | Sarileru Neekevvaru
+Lucky Baskhar | Sita Ramam
+Majili | Love Story

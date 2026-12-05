@@ -1,0 +1,1 @@
+module.exports = { content: ["./src/**/*.{js,jsx}"], theme: { extend: { fontFamily: { display: ['"Unbounded"', '"Arial Black"', 'system-ui', 'sans-serif'], sans: ['"Inter"', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] } } } };

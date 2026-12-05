@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html,body,#root{height:100%}
+body{margin:0;background:#070a18;color:#e2e8f0;color-scheme:dark;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+body{background-image:radial-gradient(ellipse at top,#1e1b4b 0%,#070a18 60%);background-attachment:fixed}
+.font-display{font-weight:800;letter-spacing:-.02em}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

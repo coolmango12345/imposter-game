@@ -1,0 +1,13 @@
+# Installed packages and build output (recreated by "npm install" and "npm run build")
+node_modules/
+dist/
+
+# Generated from words.txt during the build
+src/words.js
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
