@@ -7,6 +7,7 @@
 #   If you leave out "| Decoy word", the game uses another word from the same category.
 # - Lines starting with # are notes and are ignored. Blank lines are fine.
 # - To add a category, add a new [Name] line with words under it. To remove one, delete its block.
+# - A [Pack: Name] line starts a separate word pack (see the bottom of this file).
 # - Aim for at least 6 words per category so the imposter's 6-choice guess grid works well.
 # The main copy of this list is the "Imposter Game Word List" Claude Doc. Ask Claude to sync it here.
 # You can also edit this file directly on GitHub and commit; the live game rebuilds itself in about a minute.
@@ -326,54 +327,81 @@ Tollywood | TV Serial
 IKEA | Inorbit Mall
 Shamshabad Airport | ORR
 
-[Telugu Movies]
-Magadheera | Sye Raa
-Arya 2 | Julayi
-Kick | Krack
-Arundhati | Bhaagamathie
-Baahubali | Bimbisara
-RRR | Magadheera
-Pushpa | Rangasthalam
-Salaar | Saaho
-Eega | Karthikeya 2
-Arjun Reddy | Geetha Govindam
-Geetha Govindam | Dear Comrade
-Rangasthalam | Uppena
-Ala Vaikunthapurramuloo | Attarintiki Daredi
-Sarileru Neekevvaru | Maharshi
-Srimanthudu | Bharat Ane Nenu
-Dookudu | Aagadu
-Businessman | Spyder
-Gabbar Singh | Bheemla Nayak
-Attarintiki Daredi | Ala Vaikunthapurramuloo
-Jersey | Hi Nanna
-Mahanati | Sita Ramam
-Fidaa | Love Story
-Pelli Choopulu | Ee Nagaraniki Emaindi
-Ee Nagaraniki Emaindi | Jathi Ratnalu
-Jathi Ratnalu | DJ Tillu
-Uppena | Baby
-Sita Ramam | Hi Nanna
-Karthikeya 2 | HanuMan
-HanuMan | Karthikeya 2
-Kalki 2898 AD | Saaho
-Devara | Aravinda Sametha
-Akhanda | Veera Simha Reddy
-Bheemla Nayak | Vakeel Saab
-Temper | Jai Lava Kusa
-Janatha Garage | Nannaku Prematho
-Race Gurram | Sarrainodu
-Maharshi | Srimanthudu
-Bharat Ane Nenu | Leader
-Ye Maaya Chesave | Ninnu Kori
-Manam | Soggade Chinni Nayana
-Kshanam | Goodachari
-Baby | Uppena
-Dasara | Rangasthalam
-Hi Nanna | Jersey
-Mirchi | Srimanthudu
-DJ Tillu | Tillu Square
-Waltair Veerayya | Khaidi No. 150
-Guntur Kaaram | Sarileru Neekevvaru
-Lucky Baskhar | Sita Ramam
-Majili | Love Story
+# ---------------------------------------------------------------------------
+# WORD PACKS
+# Everything above is the default "General" pack. A [Pack: Name] line starts a new pack;
+# the group picks the pack on the setup screen. Words placed right under a [Pack: Name] line
+# go in a category with the pack's name (that name is the imposter's hint). You can also add
+# [Category] lines inside a pack to split it up. To add movies, add lines below.
+# ---------------------------------------------------------------------------
+
+[Pack: Telugu Movies]
+Baahubali | Traitor
+RRR | Zoo
+Magadheera | Aghora
+Eega | Garudavega
+Maryada Ramanna | Cycle
+Chatrapathi | Varsham
+Kalki 2898 AD | Bujji
+Salaar | Dinosaur
+Hanu-Man | Adipurush
+Devara | Katha
+Pokiri | Seethamma Vakitlo Sirimalle Chettu
+Okkadu | Iddarammayilatho
+Athadu | Khaleja
+Dookudu | Small Boss
+Srimanthudu | Khaleja
+Bharat Ane Nenu | Message
+Guntur Kaaram | Mirchi
+Kushi | Bhoomika
+Jalsa | Ileana
+Gabbar Singh | Police Station
+Attarintiki Daredi | Samantha
+OG | Salaar
+Arya | Dude
+Race Gurram | Speed
+Ala Vaikunthapurramuloo | Swap
+Pushpa | Flower
+Temper | Anger
+Rangasthalam | Ram Charan
+Darling | Mr. Perfect
+Oosaravelli | Nayak
+Indra | Tagore
+Khaidi No. 150 | Chiranjeevi
+Akhanda | KGF
+Ninne Pelladata | Nagarjuna
+Manam | ANR
+Bommarillu | Genelia
+Happy Days | College
+Arjun Reddy | Fighter
+Geetha Govindam | Bus
+Fidaa | Sai Pallavi
+Uppena | Fisherman
+Pelli Choopulu | Food
+Ee Nagaraniki Emaindi | Goa Trip
+Jersey | Shirt
+Sita Ramam | Letters
+Mahanati | Kathanayakudu
+DJ Tillu | Music
+Businessman | Mumbai
+Maharshi | Mahanati
+Sarileru Neekevvaru | Military
+Nenokkadine | Team
+Julayi | December
+Yamadonga | Dongala Mutha
+Adhurs | Suit
+Nannaku Prematho | Animal
+Orange | Colors
+Mirchi | Sugar
+Shankar Dada MBBS | Genius
+Legend | Paradise
+F2 | Racing
+Hi Nanna | Mother
+Taxiwaala | Poor
+Jathi Ratnalu | RRR
+Baby | Auto
+Robo | AI
+Jailer | Criminal
+Aparichitudu | Ghajini
+Ghajini | Love Story
+Master | Blaster
