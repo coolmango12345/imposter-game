@@ -5,9 +5,13 @@ import {
   RotateCcw, ChevronRight, Lightbulb, MapPin, UtensilsCrossed, Lamp, Clapperboard, Cat, Briefcase,
   Layers, Film, Landmark, Flower2, Check, Lock, ArrowRight, LogOut, Minus, UserPlus, Sparkles, ShieldAlert, Keyboard, LayoutGrid, Hand,
 } from "lucide-react";
-import { CATEGORIES, CATEGORY_KEYS } from "./words.js";
+import { CATEGORIES, PACKS, PACK_KEYS } from "./words.js";
 
 const CAT_ICONS = { places: MapPin, food: UtensilsCrossed, objects: Lamp, pop: Clapperboard, animals: Cat, jobs: Briefcase, india: Flower2, hyderabad: Landmark, telugu: Film, mixed: Layers };
+// The pack in use, and its categories. Falls back to the first pack (General) if the saved one is gone.
+const packOf = (settings) => (PACKS[settings.pack] ? settings.pack : PACK_KEYS[0]);
+const packCats = (settings) => PACKS[packOf(settings)].categories;
+const catOf = (settings) => (packCats(settings).includes(settings.category) ? settings.category : "mixed");
 const QUICK_NAMES = ["Alex", "Priya", "Sam", "Jordan", "Maya", "Leo", "Zoe", "Ravi"];
 const TIMER_OPTIONS = [1, 2, 3, 4, 5];
 const IMPOSTER_TIPS = [
@@ -41,7 +45,7 @@ const maxImposters = (n) => Math.max(1, Math.min(3, Math.floor((n - 1) / 2)));
 const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 const uid = () => Math.random().toString(36).slice(2, 9);
 
-const DEFAULT_SETTINGS = { imposters: 1, category: "mixed", minutes: 3, hint: true, undercover: false, undercoverKnows: false, secretBallot: false };
+const DEFAULT_SETTINGS = { imposters: 1, pack: "general", category: "mixed", minutes: 3, hint: true, undercover: false, undercoverKnows: false, secretBallot: false };
 
 function loadSaved() {
   try {
@@ -256,7 +260,7 @@ function App({ initial }) {
 
   const startRound = (nextRoundNo) => {
     if (players.length < 3) return setSetupError("Add at least 3 players to start.");
-    const catKey = CATEGORIES[settings.category] ? settings.category : pick(CATEGORY_KEYS);
+    const catKey = catOf(settings) === "mixed" ? pick(packCats(settings)) : settings.category;
     const cat = CATEGORIES[catKey];
     let pool = cat.words.filter(([w]) => !used.includes(w));
     let nextUsed = used;
@@ -377,7 +381,8 @@ function App({ initial }) {
 
   /* ---------- SETUP ---------- */
   if (phase === "setup") {
-    const catChoices = [...CATEGORY_KEYS, "mixed"];
+    const curPack = packOf(settings);
+    const catChoices = packCats(settings).length > 1 ? [...packCats(settings), "mixed"] : [];
     return (
       <Screen>
         {topBar}
@@ -430,11 +435,30 @@ function App({ initial }) {
           </div>
         </Panel>
 
+        {PACK_KEYS.length > 1 && (
+          <Panel title="Word pack" icon={Layers}>
+            <div className="grid grid-cols-2 gap-2">
+              {PACK_KEYS.map((k) => {
+                const on = curPack === k;
+                const n = PACKS[k].categories.reduce((t, c) => t + CATEGORIES[c].words.length, 0);
+                return (
+                  <button key={k} onClick={() => setS({ pack: k, category: "mixed" })} aria-pressed={on}
+                    className={`min-h-[56px] rounded-2xl px-3 py-2 flex flex-col justify-center text-left font-semibold text-sm leading-tight transition ${on ? "bg-cyan-400/15 text-cyan-200 ring-2 ring-cyan-400" : "bg-slate-800/80 text-slate-200 ring-1 ring-slate-600/60"}`}>
+                    {PACKS[k].label}
+                    <span className={`text-xs font-normal mt-0.5 ${on ? "text-cyan-300/80" : "text-slate-400"}`}>{n} words</span>
+                  </button>
+                );
+              })}
+            </div>
+          </Panel>
+        )}
+
+        {catChoices.length > 0 && (
         <Panel title="Category" icon={LayoutGrid}>
           <div className="grid grid-cols-2 gap-2">
             {catChoices.map((k) => {
               const Icon = CAT_ICONS[k] || Sparkles;
-              const on = (CATEGORIES[settings.category] ? settings.category : "mixed") === k;
+              const on = catOf(settings) === k;
               return (
                 <button key={k} onClick={() => setS({ category: k })} aria-pressed={on}
                   className={`min-h-[56px] rounded-2xl px-3 flex items-center gap-2 text-left font-semibold text-sm leading-tight transition ${k === "mixed" && catChoices.length % 2 ? "col-span-2" : ""} ${on ? "bg-cyan-400/15 text-cyan-200 ring-2 ring-cyan-400" : "bg-slate-800/80 text-slate-200 ring-1 ring-slate-600/60"}`}>
@@ -445,6 +469,7 @@ function App({ initial }) {
             })}
           </div>
         </Panel>
+        )}
 
         <Panel title="Discussion timer" icon={Timer}>
           <div className="grid grid-cols-5 gap-2">

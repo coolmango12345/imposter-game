@@ -6,7 +6,7 @@ A pass-and-play party game for one phone and 3 to 12 players. Everyone secretly 
 
 ## How to play
 
-1. Add the players' names, choose how many imposters and which categories to use, then tap Start.
+1. Add the players' names, choose how many imposters, the word pack and which categories to use, then tap Start.
 2. Pass the phone around. Each player taps to see their card privately, then hides it and passes on.
    - Crew players see the secret word.
    - Imposters see a blank card (with the category as a hint, if that option is on), or a similar decoy word in Undercover mode.
@@ -32,6 +32,7 @@ All words live in **`words.txt`**. The main copy of the list is kept in a Claude
    - The decoy is the similar word imposters get in Undercover mode. It is optional.
    - Lines starting with `#` are notes and are ignored.
    - Aim for at least 6 words per category.
+   - A `[Pack: Name]` line starts a separate word pack, such as `[Pack: Telugu Movies]`. Everything above the first pack line is the default General pack. The group switches packs on the setup screen. Words placed right under a pack line go in a category with the pack's name; to add more, just add lines there.
 3. Tap **Commit changes**. The live game updates itself in about a minute.
 
 If the game does not update, open the **Actions** tab. A red cross means the build failed; click it to see the reason.
